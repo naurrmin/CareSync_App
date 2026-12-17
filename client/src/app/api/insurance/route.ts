@@ -1,4 +1,4 @@
-import { NextResponse } from "next / server";
+import { NextResponse } from "next/server";
 import { addApproval, listApprovals } from "@/lib/store";
 import { DEMO_INSURER } from "@/lib/data";
 
